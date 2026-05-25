@@ -1,0 +1,10 @@
+[
+    {
+        "task": "Estudar MCP",
+        "done": false
+    },
+    {
+        "task": "Treinar OpenCV",
+        "done": true
+    }
+]
